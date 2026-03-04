@@ -1,0 +1,7 @@
+streamlit
+pandas
+duckdb
+numpy
+plotly
+transformers
+torch
